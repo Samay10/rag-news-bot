@@ -142,8 +142,6 @@ DELETE /clear/{session_id}
 - **Frontend**: Calls API, renders messages, supports history clearing  
 - **Design decisions**: Lightweight local stack (Chroma + Redis) for fast prototyping, fallback to Gemini normal mode when no RAG needed  
 
-**Live Deployment** (optional: Render, Vercel, or Railway)  
-
 ---
 
 ## Future Improvements  
