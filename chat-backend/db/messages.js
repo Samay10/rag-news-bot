@@ -1,0 +1,1 @@
+Message.create({ session_id, user, text, timestamp });
